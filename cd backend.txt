@@ -1,0 +1,6 @@
+cd backend
+npm init -y
+npm install express cors dotenv jsonwebtoken
+npm install @simplewebauthn/server @simplewebauthn/browser
+npm install sqlite3 uuid
+npm install nodemon --save-dev
