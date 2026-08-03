@@ -1,0 +1,30 @@
+webauthn-passkey-auth/
+├── backend/
+│   ├── server.js
+│   ├── package.json
+│   ├── .env
+│   ├── routes/
+│   │   ├── auth.js
+│   │   └── risk.js
+│   ├── controllers/
+│   │   ├── authController.js
+│   │   └── riskController.js
+│   ├── models/
+│   │   ├── User.js
+│   │   └── Session.js
+│   ├── services/
+│   │   ├── webauthnService.js
+│   │   └── riskService.js
+│   └── utils/
+│       └── db.js
+├── frontend/
+│   ├── index.html
+│   ├── dashboard.html
+│   ├── admin.html
+│   ├── css/
+│   │   └── style.css
+│   └── js/
+│       ├── webauthn.js
+│       ├── risk.js
+│       └── dashboard.js
+└── README.md
